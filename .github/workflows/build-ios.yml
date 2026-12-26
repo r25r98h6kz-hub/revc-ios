@@ -6,6 +6,11 @@ on:
   workflow_dispatch:
 
 jobs:
+  runner-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hosted runner ok"
+
   build-ipa:
     runs-on: macos-15-intel
     timeout-minutes: 120
