@@ -38,7 +38,10 @@ workflows:
           cmake -S native/ios -B build -G Xcode \
             -DCMAKE_SYSTEM_NAME=iOS \
             -DCMAKE_OSX_ARCHITECTURES=arm64 \
-            -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0 \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=15.0 \
+            -DCMAKE_XCODE_ATTRIBUTE_IPHONEOS_DEPLOYMENT_TARGET=15.0 \
+            -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO \
+            -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_REQUIRED=NO \
             -DCMAKE_OSX_SYSROOT=iphoneos \
             -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
             -DFETCHCONTENT_SOURCE_DIR_OPENAL="$CM_BUILD_DIR/deps/openal-soft" \
